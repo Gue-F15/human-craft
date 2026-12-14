@@ -74,5 +74,5 @@ This project is **completely free** for everyone to use, learn from, and share. 
 
 ## Contact
 
-For software services, collaborations, or inquiries:  
-**Email:** [`v9vell@gmail.com`](mailto:v9vell@gmail.com)
+For software services, collaborations, or inquiries, join **GueX studio** on Discord:  
+**Discord:** [GueX studio](https://discord.gg/hEv8SSAZrA)
