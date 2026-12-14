@@ -1,7 +1,7 @@
-![human-craft banner](./assets/banner.jpg)
+![human-craft — Before and After](./assets/hero-banner.png)
 
 <p align="center">
-  <img src="./assets/avatar.jpg" alt="human-craft avatar" width="84" />
+  <img src="./assets/avatar.jpg" alt="human-craft avatar" width="76" />
 </p>
 
 <h1 align="center">human-craft</h1>
@@ -39,11 +39,8 @@ Copy [`AGENTS.md`](./AGENTS.md), [`.cursorrules`](./.cursorrules), or [`SKILL.md
 
 ---
 
-## Visual Overview: Before & After
+## Real Live App Comparison
 
-![human-craft Before and After Poster](./assets/showcase-poster.jpg)
-
-### Real Live App Comparison
 Same exact JavaScript logic and features—transformed using **`human-craft` (`raw-utility` preset)**:
 
 ![Real Before and After Comparison](./assets/before-after.png)
@@ -76,3 +73,7 @@ This project is **completely free** for everyone to use, learn from, and share. 
 
 For software services, collaborations, or inquiries, join **GueX studio** on Discord:  
 **Discord:** [GueX studio](https://discord.gg/Tt7uEydg7R)
+
+---
+
+<sub>`#anti-slop` `#ai-slop` `#human-craft` `#cursorrules` `#agents-md` `#claude-code` `#frontend-design` `#ui-design` `#premiere-pro` `#prompt-engineering` `#design-system` `#open-source`</sub>
