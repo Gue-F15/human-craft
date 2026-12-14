@@ -39,6 +39,14 @@ Copy [`AGENTS.md`](./AGENTS.md), [`.cursorrules`](./.cursorrules), or [`SKILL.md
 
 ---
 
+## Real Result: Before & After
+
+Same exact JavaScript logic and features—transformed using **`human-craft` (`raw-utility` preset)**:
+
+![Real Before and After Comparison](./assets/before-after.png)
+
+---
+
 ## What's Inside
 
 - **[`01-gui-and-templates/`](./01-gui-and-templates/)** — Visual rules + three distinct human-crafted presets:
