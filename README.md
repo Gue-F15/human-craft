@@ -69,3 +69,10 @@ Same exact JavaScript logic and features—transformed using **`human-craft` (`r
 Created by **Osama alharbi**.
 
 This project is **completely free** for everyone to use, learn from, and share. **Selling, reselling, paywalling, or packaging this repository into a paid product is strictly prohibited.** See [`LICENSE`](./LICENSE) for details.
+
+---
+
+## Contact
+
+For software services, collaborations, or inquiries:  
+**Email:** [`v9vell@gmail.com`](mailto:v9vell@gmail.com)
