@@ -39,8 +39,11 @@ Copy [`AGENTS.md`](./AGENTS.md), [`.cursorrules`](./.cursorrules), or [`SKILL.md
 
 ---
 
-## Real Result: Before & After
+## Visual Overview: Before & After
 
+![human-craft Before and After Poster](./assets/showcase-poster.jpg)
+
+### Real Live App Comparison
 Same exact JavaScript logic and features—transformed using **`human-craft` (`raw-utility` preset)**:
 
 ![Real Before and After Comparison](./assets/before-after.png)
