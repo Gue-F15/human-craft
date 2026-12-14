@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Make AI-assisted work look like a real person built it.</strong><br />
-  By <strong>Osama alharbi</strong> — 100% Free & Open Source (No Resale)
+  By <strong>Osama alharbi</strong> — Open Source (Non-Commercial)
 </p>
 
 ---
